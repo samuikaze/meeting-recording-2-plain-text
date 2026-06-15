@@ -1,0 +1,14 @@
+# AI assistant config (symlinks set up locally — see README)
+.claude/
+.cursor/
+.aider*
+.continue/
+.copilot/
+
+.venv/
+.env
+output/
+models/
+__pycache__/
+*.pyc
+*.pyo
